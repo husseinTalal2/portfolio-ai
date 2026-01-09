@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Hussein's Chaotic Portfolio",
+  "description": "A wacky, high-energy interactive portfolio for Hussein Talal Majeed, featuring physics-based skills, a retro job OS, and chaotic animations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
